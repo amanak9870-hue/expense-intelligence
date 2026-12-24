@@ -1,5 +1,6 @@
-**Live Demo:** https://onrender.com *(Note: Hosted on Render free tier; initial load may take ~30 seconds if idle)*
 # Personal Finance & Expense Intelligence Platform
+
+**Live Demo:** https://onrender.com *(Note: Hosted on Render free tier; initial load may take ~30 seconds if idle)*
 A full-stack personal finance and budget tracking application built with **FastAPI**, **React**, **SQLite**, and **Recharts**.
 
 ## Key Features
