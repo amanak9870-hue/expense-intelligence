@@ -16,7 +16,8 @@ import {
 import { Download, LogOut, Trash2, Edit3, Wallet } from "lucide-react";
 import "./App.css";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
+const API_URL = import.meta.env.VITE_API_URL || "https://expense-intelligence-vvkh.onrender.com";
+
 const COLORS = ["#2563eb", "#10b981", "#f59e0b", "#ef4444", "#8b5cf6", "#ec4899"];
 
 export default function App() {
